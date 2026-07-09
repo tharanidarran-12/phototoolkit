@@ -1,0 +1,6 @@
+{
+  "name": "PhotoToolkit Settings",
+  "description": "A comprehensive settings panel for PhotoToolkit, including profile information, security settings, billing, notifications, and application preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
